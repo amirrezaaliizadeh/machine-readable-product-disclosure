@@ -17,7 +17,7 @@ draw_sample.py               reproduces sample_manifest.csv from frame_manifest.
 analyze.py                   Wilson intervals, summary.json and all figures (python analyze.py, needs matplotlib and numpy)
 browser_collector.js         in-browser collector used for the primary pass (robots.txt first, >= 2.5 s between requests); the second pass used the
                              same parsing with fetch(url, {credentials: 'omit'})
-extraction_code/             Python extraction and summary code, unit tests and a URL template (python -m unittest in extraction_code/tests)
+code/             Python extraction and summary code, unit tests and a URL template (python -m unittest in code/tests)
 figures/, figure1.png        figures used in the manuscript
 
 NOTES
