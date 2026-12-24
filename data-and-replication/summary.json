@@ -1,0 +1,225 @@
+{
+ "S": {
+  "New Balance": {
+   "n": 20,
+   "retrieved": 20,
+   "detected": 20,
+   "detected_ci": [
+    0.8388698745050667,
+    1
+   ],
+   "mean_variant_aware": 1.0,
+   "mean_top_level": 0.375,
+   "complete_top_level": 0,
+   "without_cookies": 0,
+   "without_cookies_ci": [
+    0,
+    0.16113012549493322
+   ],
+   "productgroup": 20,
+   "men": 10,
+   "women": 10,
+   "first_node_equal": 20,
+   "nodes_median": 31.0,
+   "nodes_min": 2,
+   "nodes_max": 182,
+   "html_mb_median": 0.5948895,
+   "html_mb_min": 0.543083,
+   "html_mb_max": 0.754657,
+   "top_level_prevalence": {
+    "name": 1.0,
+    "brand": 1.0,
+    "description": 1.0,
+    "image": 0.0,
+    "price": 0.0,
+    "priceCurrency": 0.0,
+    "availability": 0.0,
+    "identifier": 0.0
+   }
+  },
+  "ASICS": {
+   "n": 20,
+   "retrieved": 20,
+   "detected": 20,
+   "detected_ci": [
+    0.8388698745050667,
+    1
+   ],
+   "mean_variant_aware": 1.0,
+   "mean_top_level": 1.0,
+   "complete_top_level": 20,
+   "without_cookies": 20,
+   "without_cookies_ci": [
+    0.8388698745050667,
+    1
+   ],
+   "productgroup": 20,
+   "men": 10,
+   "women": 10,
+   "first_node_equal": 20,
+   "nodes_median": 26.5,
+   "nodes_min": 17,
+   "nodes_max": 36,
+   "html_mb_median": 2.6425145,
+   "html_mb_min": 2.621018,
+   "html_mb_max": 2.667993,
+   "top_level_prevalence": {
+    "name": 1.0,
+    "brand": 1.0,
+    "description": 1.0,
+    "image": 1.0,
+    "price": 1.0,
+    "priceCurrency": 1.0,
+    "availability": 1.0,
+    "identifier": 1.0
+   }
+  },
+  "On": {
+   "n": 20,
+   "retrieved": 20,
+   "detected": 20,
+   "detected_ci": [
+    0.8388698745050667,
+    1
+   ],
+   "mean_variant_aware": 1.0,
+   "mean_top_level": 0.375,
+   "complete_top_level": 0,
+   "without_cookies": 20,
+   "without_cookies_ci": [
+    0.8388698745050667,
+    1
+   ],
+   "productgroup": 20,
+   "men": 10,
+   "women": 10,
+   "first_node_equal": 20,
+   "nodes_median": 5.5,
+   "nodes_min": 2,
+   "nodes_max": 14,
+   "html_mb_median": 0.5758575,
+   "html_mb_min": 0.483443,
+   "html_mb_max": 0.767934,
+   "top_level_prevalence": {
+    "name": 1.0,
+    "brand": 1.0,
+    "description": 1.0,
+    "image": 0.0,
+    "price": 0.0,
+    "priceCurrency": 0.0,
+    "availability": 0.0,
+    "identifier": 0.0
+   }
+  },
+  "Under Armour": {
+   "n": 20,
+   "retrieved": 20,
+   "detected": 20,
+   "detected_ci": [
+    0.8388698745050667,
+    1
+   ],
+   "mean_variant_aware": 1.0,
+   "mean_top_level": 1.0,
+   "complete_top_level": 20,
+   "without_cookies": 20,
+   "without_cookies_ci": [
+    0.8388698745050667,
+    1
+   ],
+   "productgroup": 20,
+   "men": 10,
+   "women": 10,
+   "first_node_equal": 20,
+   "nodes_median": 66.5,
+   "nodes_min": 15,
+   "nodes_max": 128,
+   "html_mb_median": 0.922134,
+   "html_mb_min": 0.806351,
+   "html_mb_max": 1.180505,
+   "top_level_prevalence": {
+    "name": 1.0,
+    "brand": 1.0,
+    "description": 1.0,
+    "image": 1.0,
+    "price": 1.0,
+    "priceCurrency": 1.0,
+    "availability": 1.0,
+    "identifier": 1.0
+   }
+  },
+  "All": {
+   "n": 80,
+   "retrieved": 80,
+   "detected": 80,
+   "detected_ci": [
+    0.954180263735425,
+    1
+   ],
+   "mean_variant_aware": 1.0,
+   "mean_top_level": 0.6875,
+   "complete_top_level": 40,
+   "without_cookies": 60,
+   "without_cookies_ci": [
+    0.6451511899886556,
+    0.8319389418790569
+   ],
+   "productgroup": 80,
+   "men": 40,
+   "women": 40,
+   "first_node_equal": 80,
+   "nodes_median": 26.5,
+   "nodes_min": 2,
+   "nodes_max": 182,
+   "html_mb_median": 0.7871425,
+   "html_mb_min": 0.483443,
+   "html_mb_max": 2.667993,
+   "top_level_prevalence": {
+    "name": 1.0,
+    "brand": 1.0,
+    "description": 1.0,
+    "image": 0.5,
+    "price": 0.5,
+    "priceCurrency": 0.5,
+    "availability": 0.5,
+    "identifier": 0.5
+   },
+   "complete_top_level_ci": [
+    0.392972274311075,
+    0.607027725688925
+   ]
+  }
+ },
+ "second_browser": {
+  "pages": 80,
+  "same_variant_aware": 80,
+  "same_top_level": 80,
+  "product_jsonld_found": 80,
+  "challenge_pages": 0
+ },
+ "recoding": {
+  "pages": 16,
+  "decisions": 128,
+  "agree_va": 128,
+  "agree_tl": 128,
+  "top_level_present": 88,
+  "group_id_pages": 8,
+  "ci_full_agreement": [
+   0.9708620041018919,
+   0.9999999999999999
+  ]
+ },
+ "frame": {
+  "New Balance|M": 10,
+  "New Balance|W": 13,
+  "ASICS|M": 11,
+  "ASICS|W": 11,
+  "On|M": 18,
+  "On|W": 14,
+  "Under Armour|M": 19,
+  "Under Armour|W": 18
+ },
+ "frame_excluded": {
+  "Under Armour|same product code listed in both men and women categories (unisex)": 6
+ }
+}
